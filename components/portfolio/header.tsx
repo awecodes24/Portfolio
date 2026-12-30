@@ -1,6 +1,6 @@
 "use client"
 
-import { ArrowUpRight, Github, Linkedin, Mail } from "lucide-react"
+import { ArrowUpRight, Download, Github, Linkedin, Mail } from "lucide-react"
 import { useEffect, useState } from "react"
 import { ThemeToggle } from "@/components/portfolio/theme-toggle"
 
@@ -13,12 +13,6 @@ const navItems = [
 ]
 
 const socialLinks = [
-  {
-    icon: Github,
-    href: "https://github.com/awecodes24",
-    label: "GitHub",
-    external: true,
-  },
   {
     icon: Linkedin,
     href: "https://www.linkedin.com/in/abhinash-yadav-61862b3a1/",
@@ -62,13 +56,44 @@ export function Header() {
           <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
             Abhinash Kumar Yadav
           </h1>
-          <p className="text-lg font-medium text-accent">
-            Computer Engineering Student
+          <p className="text-base font-medium leading-relaxed text-accent sm:text-lg">
+            Computer Engineering Student{" "}
+            <span className="text-muted-foreground">|</span> Software
+            Engineering &amp; Applied AI
           </p>
-          <p className="max-w-sm leading-relaxed text-muted-foreground">
-            Final-year student exploring software through projects in web
-            development, applied AI, and data.
+          <p className="max-w-lg leading-relaxed text-muted-foreground">
+            I build practical software systems that combine backend
+            engineering, data processing, and artificial intelligence. I enjoy
+            understanding how technology works beneath the surface and turning
+            complex ideas into useful, working applications.
           </p>
+          <div className="mt-2 flex flex-wrap gap-3">
+            <a
+              href="#projects"
+              className="inline-flex items-center gap-2 rounded-md bg-accent px-4 py-2 text-sm font-medium text-accent-foreground transition-colors hover:bg-accent/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+            >
+              View Projects
+              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+            </a>
+            <a
+              href="/resume.pdf"
+              download
+              className="inline-flex items-center gap-2 rounded-md border border-border px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+            >
+              Download Resume
+              <Download className="h-4 w-4" aria-hidden="true" />
+            </a>
+            <a
+              href="https://github.com/awecodes24"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-md border border-border px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+            >
+              <Github className="h-4 w-4" aria-hidden="true" />
+              GitHub
+              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+            </a>
+          </div>
         </div>
         <div className="absolute right-0 top-0">
           <ThemeToggle />
