@@ -3,7 +3,7 @@ import { Badge } from "@/components/ui/badge"
 const skillGroups = [
   {
     label: "Languages",
-    skills: ["Python", "JavaScript", "TypeScript", "C", "SQL", "HTML", "CSS"],
+    skills: ["C", "C++", "Python", "JavaScript", "TypeScript", "SQL", "HTML", "CSS"],
   },
   {
     label: "Web development",
