@@ -6,32 +6,20 @@ export function AboutSection() {
           About
         </h2>
       </div>
-      <div className="flex flex-col gap-4 text-muted-foreground leading-relaxed">
+      <div className="flex max-w-2xl flex-col gap-4 leading-relaxed text-muted-foreground">
         <p>
-          I'm Abhinash — a Computer Engineering undergrad who builds things to
-          understand them. From shipping a full-stack{" "}
-          <span className="text-foreground font-medium">blogging platform</span>{" "}
-          to analyzing the{" "}
-          <span className="text-foreground font-medium">
-            UN Happiness Report
-          </span>
-          , I learn by doing.
+          I&apos;m Abhinash, a final-year Computer Engineering student. I learn
+          by building software across web development, applied AI, and data.
+          My projects range from a Nepali document Q&amp;A system to data
+          analysis and full-stack applications.
         </p>
-
         <p>
-          I gravitate toward the intersection of{" "}
-          <span className="text-foreground font-medium">web development</span>{" "}
-          and <span className="text-foreground font-medium">data</span> —
-          building interfaces that feel good and systems that make sense under
-          the hood. Currently deepening my foundations in Python, backend
-          architecture, and data engineering.
-        </p>
-
-        <p>
-          When I'm not coding, I'm breaking down something complex until it
-          clicks from first principles.
+          I enjoy understanding how a product works end to end: the interface,
+          the API, and the data behind it. I&apos;m especially interested in
+          building useful tools and learning the systems that make them
+          reliable.
         </p>
       </div>
     </section>
-  );
+  )
 }
