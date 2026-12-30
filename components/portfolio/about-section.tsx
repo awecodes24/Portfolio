@@ -8,16 +8,23 @@ export function AboutSection() {
       </div>
       <div className="flex max-w-2xl flex-col gap-4 leading-relaxed text-muted-foreground">
         <p>
-          I&apos;m Abhinash, a final-year Computer Engineering student. I learn
-          by building software across web development, applied AI, and data.
-          My projects range from a Nepali document Q&amp;A system to data
-          analysis and full-stack applications.
+          I&apos;m Abhinash, a Computer Engineering student interested in
+          building software that solves practical problems. My technical
+          interests span software engineering, backend development, artificial
+          intelligence, data systems, cybersecurity, and distributed
+          computing. I enjoy exploring not only how applications work but also
+          the underlying architectures, algorithms, and engineering principles
+          that make them reliable and efficient.
         </p>
         <p>
-          I enjoy understanding how a product works end to end: the interface,
-          the API, and the data behind it. I&apos;m especially interested in
-          building useful tools and learning the systems that make them
-          reliable.
+          I learn primarily by building, experimenting, and understanding
+          problems from first principles. My projects have involved developing
+          AI-powered document retrieval systems, analyzing coordinated
+          behaviour on social media, integrating computer vision with language
+          models, and designing automated data pipelines. I aim to grow as a
+          versatile engineer who can take an idea from concept to
+          implementation while continuously exploring new technologies and
+          engineering challenges.
         </p>
       </div>
     </section>
