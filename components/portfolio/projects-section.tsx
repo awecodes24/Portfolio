@@ -23,7 +23,7 @@ const projects: Project[] = [
     title: "Algorithmic Influence Detection System",
     description:
       "A research prototype that combines behavioral, content, and network signals to surface coordinated amplification patterns in Reddit data, with an analyst dashboard.",
-    image: "/images/project-1.jpg",
+    image: "/images/algorithmic-influence-detection.png",
     url: "https://github.com/awecodes24/Algorithmic-Influence-Detection-System",
     technologies: ["Python", "scikit-learn", "HDBSCAN", "NetworkX", "Streamlit", "SQLite"],
   },
